@@ -13,7 +13,7 @@
 
 <title>Welcome!</title>
 
-<script src="site_libs/header-attrs-2.16/header-attrs.js"></script>
+<script src="site_libs/header-attrs-2.27/header-attrs.js"></script>
 <script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <link href="site_libs/bootstrap-3.3.5/css/cosmo.min.css" rel="stylesheet" />
@@ -179,8 +179,8 @@ $(document).ready(function () {
   border-radius: 4px;
 }
 
-.tabset-dropdown > .nav-tabs > li.active:before {
-  content: "";
+.tabset-dropdown > .nav-tabs > li.active:before, .tabset-dropdown > .nav-tabs.nav-tabs-open:before {
+  content: "\e259";
   font-family: 'Glyphicons Halflings';
   display: inline-block;
   padding: 10px;
@@ -188,16 +188,9 @@ $(document).ready(function () {
 }
 
 .tabset-dropdown > .nav-tabs.nav-tabs-open > li.active:before {
-  content: "&#xe258;";
-  border: none;
-}
-
-.tabset-dropdown > .nav-tabs.nav-tabs-open:before {
-  content: "";
+  content: "\e258";
   font-family: 'Glyphicons Halflings';
-  display: inline-block;
-  padding: 10px;
-  border-right: 1px solid #ddd;
+  border: none;
 }
 
 .tabset-dropdown > .nav-tabs > li.active {
@@ -282,36 +275,42 @@ $(document).ready(function () {
 </div>
 
 
-<center>
-<div id="daniel-nowack" class="section level3">
+<div style="margin-bottom:50px;">
+
+</div>
+<div id="daniel-nowack" class="section level3"
+style="text-align:center;">
 <h3><strong>Daniel Nowack</strong></h3>
 <div
 id="social-science-researcher-at-the-german-institute-of-development-and-sustainability-idos"
 class="section level4">
 <h4>Social science researcher at the German Institute of Development and
 Sustainability (IDOS)</h4>
-</center>
-<div style="margin-bottom:50px;">
+</div>
+</div>
+<div style="margin-bottom:25px;">
 
 </div>
-<div class="homecontainer">
+<div class="row no-gutters">
+<div class="col-md-5 col-sm-9">
 <div class="image">
-<p><img src="images/dn_2023.jpg" /></p>
+<center>
+<img src="images/dn_2023.jpg" title="Source: Own photo and copyright">
+</center>
 </div>
-<div class="hometext">
-<p>I am a political scientist working on the topics of democratization
-and autocratization as well as social and cultural change. I am
-particularly interested in democracy promotion and support which
-describes how democracy can be protected and nurtured through
+</div>
+<div class="col-md-7 col-sm-12">
+<p><br><br>I am a social scientist working on the topics of
+democratization and autocratization as well as social and cultural
+change. I am particularly interested in democracy promotion and support
+which describes how democracy can be protected and nurtured through
 international (development) cooperation. My research furthermore focuses
 on how changes in values and attitudes influence democratization and
 vice versa.</p>
 </div>
 </div>
-<div style="margin-bottom:150px;">
+<div style="margin-bottom:50px;">
 
-</div>
-</div>
 </div>
 
 <!DOCTYPE html>
