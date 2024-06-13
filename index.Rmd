@@ -1,25 +1,33 @@
 ---
 title: "Welcome!"
-output: html_document
 ---
-
-<center>
-### **Daniel Nowack**
-#### Social science researcher at the German Institute of Development and Sustainability (IDOS)
-</center>
 
 <div style="margin-bottom:50px;">
 </div>
 
-<div class="homecontainer">
-<div class ="image">
-![](images/dn_2023.jpg)
+<div style="text-align:center;">   
+### **Daniel Nowack**
+#### Social science researcher at the German Institute of Development and Sustainability (IDOS)
 </div>
-<div class="hometext">
-I am a political scientist working on the topics of democratization and autocratization as well as social and cultural change. I am particularly interested in democracy promotion and support which describes how democracy can be protected and nurtured through international (development) cooperation. My research furthermore focuses on how changes in values and attitudes influence democratization and vice versa. 
+
+<div style="margin-bottom:25px;">
+</div>
+
+<div class="row no-gutters">
+  
+<div class="col-md-5 col-sm-9">
+<div class="image">
+<center>
+<img src="images/dn_2023.jpg" title="Source: Own photo and copyright">
+</center>
+</div>
+</div>
+  
+<div class="col-md-7 col-sm-12">
+<br><br>I am a social scientist working on the topics of democratization and autocratization as well as social and cultural change. I am particularly interested in democracy promotion and support which describes how democracy can be protected and nurtured through international (development) cooperation. My research furthermore focuses on how changes in values and attitudes influence democratization and vice versa. 
 </div>
 </div>
 
-<div style="margin-bottom:150px;">
+<div style="margin-bottom:50px;">
 </div>
 
