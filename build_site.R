@@ -9,9 +9,9 @@
 
 # Render
   rmarkdown::render_site()
-  rmarkdown::render_site("footer.Rmd")
+  rmarkdown::render_site("index.Rmd")
   
-# Clean
+  # Clean
   rmarkdown::clean_site(preview = TRUE)
   rmarkdown::clean_site(preview = FALSE)
   

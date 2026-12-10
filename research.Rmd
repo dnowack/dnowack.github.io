@@ -5,7 +5,7 @@ title: "Research topics"
 <div style="margin-bottom:50px;">
 </div>
 
-### This is some of my currently ongoing research... 
+### This is some of my currently ongoing research: 
 
 <div style="margin-bottom:25px;">
 </div>

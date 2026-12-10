@@ -29,8 +29,9 @@ img {
 }
 
 .no-gutters {
-  margin-right: 0;
-  margin-left: 0;
+  margin: auto;
+  width: 90%;
+  padding: 10px;
 
   > .col,
   > [class*="col-"] {
